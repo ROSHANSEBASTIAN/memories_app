@@ -24,7 +24,7 @@ class MemoryAlbumApp extends StatelessWidget {
         useMaterial3: true,
       ),
       home: const HomeScreen(),
-      debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner: false, // no change
     );
   }
 }
