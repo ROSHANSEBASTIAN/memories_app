@@ -9,7 +9,7 @@ void main() async {
   Hive.registerAdapter(MemoryAdapter());
   await Hive.openBox<Memory>('memories');
 
-  runApp(const MemoryAlbumApp());
+  runApp(const MemoryAlbumApp()); // no change
 }
 
 class MemoryAlbumApp extends StatelessWidget {
